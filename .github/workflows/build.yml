@@ -3,9 +3,9 @@ name: build
 on:
   workflow_dispatch:
 
-jobs:
+jobs:jo
   build:
-    runs-on: macos-latest
+   runs-on: macos-13
     steps:
       - uses: actions/checkout@v4
 
